@@ -55,7 +55,7 @@ export default function Home() {
       <section className="max-w-7xl mx-auto px-5 lg:px-10 py-16 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-14 items-center">
           <div>
-            <p className="uppercase tracking-[5px] text-sm text-orange-500 mb-5">
+            <p   className="uppercase tracking-[5px] text-sm text-orange-500 mb-5">
               CBSE + State Board Commerce
             </p>
 
